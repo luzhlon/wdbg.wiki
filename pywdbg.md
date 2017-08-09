@@ -37,12 +37,16 @@ WDbg对象代表了wdbg所提供的接口，所有的RPC调用都通过WDbg对�
 
 ### 常用API
 
-下面几个是通过pywdbg包装过的API，其它接口和RPC的API用法一致
+下面几个是通过pywdbg包装过的API，其它接口和**RPC的API**用法一致
 
 * WDbg.cmdloop()
   - 启动**命令循环**，和windbg的命令一致
   - 此函数会循环要求用户输入一行命令，并发送给wdbg后台执行，执行结果会通过wdbg内部的函数输出到控制台上
   - 按CTRL-C可以终止命令行循环
+
+* WDbg.stepover() ------ 单步跳过
+* WDbg.stepinto() ------ 单步进入
+* WDbg.go() ------------ 继续运行
 
 ### 事件处理
 
