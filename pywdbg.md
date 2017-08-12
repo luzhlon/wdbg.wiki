@@ -2,10 +2,10 @@
 ## 使用pywdbg的环境
 
 * python3
-* umsgpack package
+* u-msgpack-python package
 * pywdbg directory
 
-pywdbg使用python3编写，同时依赖于umsgpack这个包(用于高效的RPC交互)，这个包可通过pip3工具安装。
+pywdbg使用python3编写，同时依赖于u-msgpack-python这个包(用于高效的RPC交互)，这个包可通过pip3工具安装。
 
 pywdbg需要导入wdbg模块，使用前确保pywdbg的目录已经在python的搜寻目录里：
 * import sys; sys.path.append('PYWDBG目录')
