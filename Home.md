@@ -1,3 +1,4 @@
+**wiki的文档不再更新，请访问 https://luzhlon.github.io/wdbg/index.html 获取最新文档**
 
 ## 安装WDBG
 
